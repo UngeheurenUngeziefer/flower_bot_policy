@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plant doctor in Telegram — why are my plant leaves yellow? | ShowerFlowerBot</title>
-<meta name="description" content="Send a photo of your sick plant to ShowerFlowerBot in Telegram and get a diagnosis and what to do in seconds: yellow leaves, spots, pests, overwatering. Plus watering reminders. First 3 checks free.">
+<title>Free AI plant doctor — upload a photo, find out what's wrong | ShowerFlowerBot</title>
+<meta name="description" content="Upload a photo of your sick plant and get a diagnosis and what to do in seconds: yellow leaves, spots, pests, overwatering. Free, no sign-up. Plus watering reminders in Telegram.">
 <link rel="canonical" href="https://ungeheurenungeziefer.github.io/flower_bot_policy/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ShowerFlowerBot — your plant doctor in Telegram">
-<meta property="og:description" content="Send a photo of your sick plant, get a diagnosis and what to do in seconds. First 3 checks free.">
+<meta property="og:title" content="Free AI plant doctor — upload a photo of your plant">
+<meta property="og:description" content="Upload a photo of your sick plant, get a diagnosis and what to do in seconds. Free, no sign-up.">
 <meta property="og:url" content="https://ungeheurenungeziefer.github.io/flower_bot_policy/">
 <meta property="og:image" content="https://ungeheurenungeziefer.github.io/flower_bot_policy/social.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ShowerFlowerBot — your plant doctor in Telegram">
-<meta name="twitter:description" content="Send a photo of your sick plant, get a diagnosis and what to do in seconds. First 3 checks free.">
+<meta name="twitter:title" content="Free AI plant doctor — upload a photo of your plant">
+<meta name="twitter:description" content="Upload a photo of your sick plant, get a diagnosis and what to do in seconds. Free, no sign-up.">
 <meta name="twitter:image" content="https://ungeheurenungeziefer.github.io/flower_bot_policy/social.png">
 <meta name="theme-color" content="#2f6b3a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
@@ -48,6 +48,25 @@ h1{font-size:clamp(30px,7vw,52px);line-height:1.08;margin:14px 0 14px;letter-spa
 .photo{justify-self:end;display:block;width:62%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border-bottom-right-radius:5px}
 .btns{justify-self:start;display:flex;gap:6px;flex-wrap:wrap;max-width:88%}
 .btns span{font-size:12.5px;font-weight:700;color:var(--green);background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px;box-shadow:0 10px 30px rgba(31,42,36,.08);display:grid;gap:12px}
+.doc input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.doc .cta{width:100%;cursor:pointer;border:0;font-family:inherit}
+.doc .cta[disabled]{opacity:.6;cursor:default}
+.doc .ghost{background:#fff;color:var(--green);border:2px solid var(--green);box-shadow:none}
+.doc .ghost:hover{background:var(--leaf)}
+.pick{display:flex;gap:12px;align-items:center}
+.pick img{width:84px;height:84px;object-fit:cover;border-radius:14px;flex:none;background:var(--leaf)}
+.pick button{border:0;background:none;color:var(--green);font:inherit;font-weight:700;padding:0;cursor:pointer;text-decoration:underline}
+.doc textarea{width:100%;min-height:84px;resize:vertical;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;font-size:15px;background:var(--cream);color:var(--ink)}
+.wait{display:flex;gap:10px;align-items:center;color:var(--muted);font-weight:600}
+.spin{width:20px;height:20px;border-radius:50%;border:3px solid var(--leaf);border-top-color:var(--green);animation:spin 1s linear infinite;flex:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.answer{background:var(--leaf);border-radius:14px;padding:14px 16px;white-space:pre-line;font-size:15.5px}
+.err{background:#fdecea;color:#8a2a1e;border-radius:12px;padding:12px 14px;font-weight:600}
+.err .cta{display:flex;color:#fff}
+.left{font-size:13px;color:var(--muted);text-align:center}
+.tg{font-size:15px;font-weight:700;text-align:center}
+[hidden]{display:none!important}
 .features{display:grid;gap:14px}
 .features .card b{font-size:17px}
 .example{font-size:12px;color:var(--muted);text-align:center;margin-top:8px}
@@ -91,11 +110,28 @@ html[lang="ru"] [data-ru]{display:revert}
 <main>
 <section class="hero">
  <div>
-  <span class="eyebrow"><span data-en>🩺 AI plant doctor in Telegram</span><span data-ru>🩺 ИИ-доктор для растений в Telegram</span></span>
-  <h1><span data-en>Send a photo of your sick plant — get a diagnosis and what to do in seconds</span><span data-ru>Отправьте фото больного растения — получите диагноз и план действий за секунды</span></h1>
-  <p class="lead"><span data-en>Yellow leaves, brown spots, tiny flies, a drooping stem? Show it to the bot and get the likely cause, 2–4 steps to take now and when to worry. Plus gentle watering reminders for every plant.</span><span data-ru>Желтеют листья, бурые пятна, мошки, поник стебель? Покажите растение боту — он назовёт вероятную причину, 2–4 шага, что сделать сейчас, и когда стоит волноваться. А ещё напомнит о поливе каждого растения.</span></p>
-  <a class="cta" href="https://t.me/ShowerFlowerBot?start=landing"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 4.6 2.9 11.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.5-1.1Zm-3.5 3.5-8.3 7.5-.3 3.3-1.5-4.7 10.1-6.3Z"/></svg><span data-en>Open in Telegram</span><span data-ru>Открыть в Telegram</span></a>
-  <p class="sub"><span data-en>First 3 checks are free · no commands, just send a photo · 11 languages</span><span data-ru>Первые 3 проверки бесплатно · без команд, просто фото · 11 языков</span></p>
+  <span class="eyebrow"><span data-en>🩺 Free AI plant doctor</span><span data-ru>🩺 Бесплатный ИИ-доктор для растений</span></span>
+  <h1><span data-en>Snap your sick plant — get a diagnosis in seconds</span><span data-ru>Сфотографируйте больное растение — диагноз за секунды</span></h1>
+  <p class="lead"><span data-en>Yellow leaves, brown spots, tiny flies, a drooping stem? Upload a photo and get the likely cause, 2–4 steps to take now and when to worry.</span><span data-ru>Желтеют листья, бурые пятна, мошки, поник стебель? Загрузите фото — и узнайте вероятную причину, 2–4 шага, что сделать сейчас, и когда стоит волноваться.</span></p>
+  <div class="doc" id="doctor">
+   <input type="file" id="photo" accept="image/*">
+   <label class="cta" for="photo" id="pickBtn">📷 <span data-en>Check my plant — free</span><span data-ru>Проверить растение — бесплатно</span></label>
+   <div id="ready" hidden>
+    <div class="pick"><img id="preview" alt=""><div><b><span data-en>Photo ready</span><span data-ru>Фото готово</span></b><br><button type="button" id="change"><span data-en>Choose another</span><span data-ru>Выбрать другое</span></button></div></div>
+    <textarea id="question" maxlength="500" data-ph-en="Anything to add? e.g. “leaves turned yellow after I moved it” (optional)" data-ph-ru="Что добавить? Например: «листья пожелтели после переезда» (необязательно)"></textarea>
+    <button type="button" class="cta" id="send">🩺 <span data-en>Get diagnosis</span><span data-ru>Получить диагноз</span></button>
+   </div>
+   <div class="wait" id="wait" hidden><div class="spin"></div><span data-en>Looking at your plant… (about 10 seconds)</span><span data-ru>Смотрю на ваше растение… (около 10 секунд)</span></div>
+   <div class="err" id="err" hidden></div>
+   <div id="done" hidden>
+    <div class="answer" id="answer"></div>
+    <p class="left" id="left"></p>
+    <p class="tg"><span data-en>Want watering reminders for this plant?</span><span data-ru>Нужны напоминания о поливе?</span></p>
+    <a class="cta" id="tgDone" href="https://t.me/ShowerFlowerBot?start=web"><span data-en>Get reminders in Telegram</span><span data-ru>Напоминания в Telegram</span></a>
+    <button type="button" class="cta ghost" id="again" style="margin-top:10px">📷 <span data-en>Check another plant</span><span data-ru>Проверить другое растение</span></button>
+   </div>
+  </div>
+  <p class="sub"><span data-en>3 free checks a day · no sign-up · also works in <a href="https://t.me/ShowerFlowerBot?start=landing" class="tglink">Telegram</a> with watering reminders</span><span data-ru>3 бесплатные проверки в день · без регистрации · есть и в <a href="https://t.me/ShowerFlowerBot?start=landing" class="tglink">Telegram</a> с напоминаниями о поливе</span></p>
  </div>
  <div class="phone" aria-label="Example chat">
   <div class="chat">
@@ -149,8 +185,8 @@ html[lang="ru"] [data-ru]{display:revert}
 
 <section class="final">
  <h2><span data-en>Is your plant looking sad?</span><span data-ru>Растение грустит?</span></h2>
- <p><span data-en>Show it to the plant doctor: the first 3 checks are free.</span><span data-ru>Покажите его доктору — первые 3 проверки бесплатно.</span></p>
- <a class="cta" href="https://t.me/ShowerFlowerBot?start=landing"><span data-en>Open in Telegram</span><span data-ru>Открыть в Telegram</span></a>
+ <p><span data-en>Show it to the plant doctor: free, no sign-up.</span><span data-ru>Покажите его доктору — бесплатно и без регистрации.</span></p>
+ <a class="cta" href="#doctor"><span data-en>📷 Check my plant</span><span data-ru>📷 Проверить растение</span></a>
 </section>
 </main>
 
@@ -167,6 +203,78 @@ html[lang="ru"] [data-ru]{display:revert}
   function alt(){if(img)img.alt=html.lang==='ru'?img.dataset.altRu:altEn;}
   alt();
   document.querySelectorAll('[data-set-lang]').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.setLang);alt()})});
+})();
+</script>
+<script>
+(function(){
+  var API='https://wlkbl.com/flowerBot/api/';
+  var html=document.documentElement, $=function(id){return document.getElementById(id)};
+  var params=new URLSearchParams(location.search);
+  var src=(params.get('src')||'web').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,24)||'web';
+  // Telegram links carry where the visitor came from: /start landing_tiktok, web_tiktok
+  document.querySelectorAll('a[href^="https://t.me/ShowerFlowerBot?start="]').forEach(function(a){
+    var label=a.id==='tgDone'?'web':'landing'; if(src!=='web')label+='_'+src; a.href='https://t.me/ShowerFlowerBot?start='+label;
+  });
+  var T={
+    en:{limit:'You have used today’s 3 free checks. Keep going in Telegram — 3 more free checks there.',busy:'The doctor is very busy right now. Please try again in a while, or use the Telegram bot.',
+        not_an_image:'That file doesn’t look like a photo. Please choose a JPG or PNG picture.',too_large:'The photo is too large. Please choose a smaller one.',
+        error:'The doctor couldn’t answer this time. Please try again with a clearer photo of the leaves and stem.',net:'Connection problem. Please check your internet and try again.',
+        left:function(n){return n>0?n+' free check'+(n===1?'':'s')+' left today':'That was your last free check today'}},
+    ru:{limit:'Сегодняшние 3 бесплатные проверки закончились. Продолжите в Telegram — там ещё 3 бесплатно.',busy:'Доктор сейчас очень занят. Попробуйте позже или воспользуйтесь ботом в Telegram.',
+        not_an_image:'Похоже, это не фото. Выберите картинку JPG или PNG.',too_large:'Фото слишком большое. Выберите поменьше.',
+        error:'В этот раз доктор не смог ответить. Попробуйте ещё раз с более чётким фото листьев и стебля.',net:'Проблема со связью. Проверьте интернет и попробуйте снова.',
+        left:function(n){return n>0?'Осталось бесплатных проверок сегодня: '+n:'Это была последняя бесплатная проверка на сегодня'}}
+  };
+  function t(k){var d=T[html.lang]||T.en;return d[k]||T.en[k]}
+  function placeholder(){var q=$('question');q.placeholder=html.lang==='ru'?q.dataset.phRu:q.dataset.phEn}
+  placeholder();
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){b.addEventListener('click',placeholder)});
+  var blob=null;
+  function show(state){
+    $('pickBtn').hidden=state!=='pick'; $('ready').hidden=state!=='ready'; $('wait').hidden=state!=='wait'; $('done').hidden=state!=='done';
+    if(state!=='err')$('err').hidden=true;
+  }
+  function fail(msg,key){$('err').textContent=msg;if(key==='limit'||key==='busy'){var a=document.createElement('a');a.className='cta';a.style.marginTop='10px';a.href=$('tgDone').href;a.textContent=html.lang==='ru'?'Открыть в Telegram':'Open in Telegram';$('err').appendChild(a)}$('err').hidden=false;$('wait').hidden=true;$('ready').hidden=!blob;$('pickBtn').hidden=!!blob;$('send').disabled=false}
+  // Resize in the browser: a 1280 px JPEG is plenty for the doctor and uploads fast on mobile data
+  function shrink(file){
+    return new Promise(function(resolve,reject){
+      var url=URL.createObjectURL(file), img=new Image();
+      img.onload=function(){
+        var k=Math.min(1,1280/Math.max(img.naturalWidth,img.naturalHeight));
+        var c=document.createElement('canvas'); c.width=Math.round(img.naturalWidth*k); c.height=Math.round(img.naturalHeight*k);
+        c.getContext('2d').drawImage(img,0,0,c.width,c.height); URL.revokeObjectURL(url);
+        c.toBlob(function(b){b?resolve(b):reject()},'image/jpeg',0.85);
+      };
+      img.onerror=function(){URL.revokeObjectURL(url);reject()};
+      img.src=url;
+    });
+  }
+  $('photo').addEventListener('change',function(){
+    var f=this.files&&this.files[0]; this.value=''; if(!f)return;
+    shrink(f).then(function(b){blob=b;$('preview').src=URL.createObjectURL(b);show('ready');$('send').disabled=false})
+      .catch(function(){blob=null;show('pick');fail(t('not_an_image'))});
+  });
+  $('change').addEventListener('click',function(){$('photo').click()});
+  $('again').addEventListener('click',function(){blob=null;$('question').value='';show('pick');$('photo').click()});
+  function poll(job,tries){
+    fetch(API+'result/'+job).then(function(r){return r.json()}).then(function(d){
+      if(d.status==='done'){
+        // the answer is plain text with light **bold**: escape it, then bold the marked parts
+        var safe=d.answer.replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'}).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#+\s*/gm,'');
+        $('answer').innerHTML=safe; show('done');
+      } else if(d.status==='pending'&&tries<60){setTimeout(function(){poll(job,tries+1)},1500)}
+      else fail(t('error'));
+    }).catch(function(){tries<60?setTimeout(function(){poll(job,tries+1)},2000):fail(t('net'))});
+  }
+  $('send').addEventListener('click',function(){
+    if(!blob)return; $('send').disabled=true; show('wait');
+    var fd=new FormData(); fd.append('photo',blob,'plant.jpg'); fd.append('question',$('question').value); fd.append('lang',html.lang==='ru'?'ru':'en'); fd.append('src',src);
+    fetch(API+'diagnose',{method:'POST',body:fd}).then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})})
+      .then(function(x){
+        if(!x.ok)return fail(t(x.d.error||'error'),x.d.error);
+        $('left').textContent=t('left')(x.d.left); poll(x.d.job,0);
+      }).catch(function(){fail(t('net'))});
+  });
 })();
 </script>
 </body>
