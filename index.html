@@ -131,7 +131,7 @@ html[lang="ru"] [data-ru]{display:revert}
     <button type="button" class="cta ghost" id="again" style="margin-top:10px">📷 <span data-en>Check another plant</span><span data-ru>Проверить другое растение</span></button>
    </div>
   </div>
-  <p class="sub"><span data-en>3 free checks a day · no sign-up · also works in <a href="https://t.me/ShowerFlowerBot?start=landing" class="tglink">Telegram</a> with watering reminders</span><span data-ru>3 бесплатные проверки в день · без регистрации · есть и в <a href="https://t.me/ShowerFlowerBot?start=landing" class="tglink">Telegram</a> с напоминаниями о поливе</span></p>
+  <p class="sub"><span data-en>1 free check a day · no sign-up · also works in <a href="https://t.me/ShowerFlowerBot?start=landing" class="tglink">Telegram</a> with watering reminders</span><span data-ru>1 бесплатная проверка в день · без регистрации · есть и в <a href="https://t.me/ShowerFlowerBot?start=landing" class="tglink">Telegram</a> с напоминаниями о поливе</span></p>
  </div>
  <div class="phone" aria-label="Example chat">
   <div class="chat">
@@ -216,11 +216,11 @@ html[lang="ru"] [data-ru]{display:revert}
     var label=a.id==='tgDone'?'web':'landing'; if(src!=='web')label+='_'+src; a.href='https://t.me/ShowerFlowerBot?start='+label;
   });
   var T={
-    en:{limit:'You have used today’s 3 free checks. Keep going in Telegram - your first check there is free.',busy:'The doctor is very busy right now. Please try again in a while, or use the Telegram bot.',
+    en:{limit:'You have used today’s free check. Keep going in Telegram - your first check there is free.',busy:'The doctor is very busy right now. Please try again in a while, or use the Telegram bot.',
         not_an_image:'That file doesn’t look like a photo. Please choose a JPG or PNG picture.',too_large:'The photo is too large. Please choose a smaller one.',
         error:'The doctor couldn’t answer this time. Please try again with a clearer photo of the leaves and stem.',net:'Connection problem. Please check your internet and try again.',
         left:function(n){return n>0?n+' free check'+(n===1?'':'s')+' left today':'That was your last free check today'}},
-    ru:{limit:'Сегодняшние 3 бесплатные проверки закончились. Продолжите в Telegram - там первая проверка бесплатно.',busy:'Доктор сейчас очень занят. Попробуйте позже или воспользуйтесь ботом в Telegram.',
+    ru:{limit:'Сегодняшняя бесплатная проверка уже использована. Продолжите в Telegram - там первая проверка бесплатно.',busy:'Доктор сейчас очень занят. Попробуйте позже или воспользуйтесь ботом в Telegram.',
         not_an_image:'Похоже, это не фото. Выберите картинку JPG или PNG.',too_large:'Фото слишком большое. Выберите поменьше.',
         error:'В этот раз доктор не смог ответить. Попробуйте ещё раз с более чётким фото листьев и стебля.',net:'Проблема со связью. Проверьте интернет и попробуйте снова.',
         left:function(n){return n>0?'Осталось бесплатных проверок сегодня: '+n:'Это была последняя бесплатная проверка на сегодня'}}
