@@ -169,7 +169,7 @@ html[lang="ru"] [data-ru]{display:revert}
 <section id="pricing">
  <h2><span data-en>Pricing</span><span data-ru>Цены</span></h2>
  <div class="prices">
-  <div class="card free"><b><span data-en>First 3 checks</span><span data-ru>Первые 3 проверки</span></b><div class="price"><span data-en>Free</span><span data-ru>Бесплатно</span></div><span data-en>Three photos or questions on us, plus reminders for up to 5 plants.</span><span data-ru>Три фото или вопроса за наш счёт и напоминания для 5 растений.</span></div>
+  <div class="card free"><b><span data-en>First check</span><span data-ru>Первая проверка</span></b><div class="price"><span data-en>Free</span><span data-ru>Бесплатно</span></div><span data-en>One photo or question on us, plus reminders for up to 5 plants.</span><span data-ru>Одно фото или вопрос за наш счёт и напоминания для 5 растений.</span></div>
   <div class="card"><b><span data-en>3 questions</span><span data-ru>3 вопроса</span></b><div class="price">25 ⭐</div><span data-en>Pay with Telegram Stars, no subscription, they never expire.</span><span data-ru>Оплата звёздами Telegram, без подписки, не сгорают.</span></div>
   <div class="card"><b>Premium</b><div class="price">49 ⭐ <small style="font-size:15px;color:var(--muted)">/ <span data-en>month</span><span data-ru>месяц</span></small></div><span data-en>Unlimited plant doctor, any number of plants and plant photos with reminders. Or 499 ⭐ for a year.</span><span data-ru>Безлимитный доктор, любое число растений и фото растений в напоминаниях. Или 499 ⭐ за год.</span></div>
  </div>
@@ -216,11 +216,11 @@ html[lang="ru"] [data-ru]{display:revert}
     var label=a.id==='tgDone'?'web':'landing'; if(src!=='web')label+='_'+src; a.href='https://t.me/ShowerFlowerBot?start='+label;
   });
   var T={
-    en:{limit:'You have used today’s 3 free checks. Keep going in Telegram - 3 more free checks there.',busy:'The doctor is very busy right now. Please try again in a while, or use the Telegram bot.',
+    en:{limit:'You have used today’s 3 free checks. Keep going in Telegram - your first check there is free.',busy:'The doctor is very busy right now. Please try again in a while, or use the Telegram bot.',
         not_an_image:'That file doesn’t look like a photo. Please choose a JPG or PNG picture.',too_large:'The photo is too large. Please choose a smaller one.',
         error:'The doctor couldn’t answer this time. Please try again with a clearer photo of the leaves and stem.',net:'Connection problem. Please check your internet and try again.',
         left:function(n){return n>0?n+' free check'+(n===1?'':'s')+' left today':'That was your last free check today'}},
-    ru:{limit:'Сегодняшние 3 бесплатные проверки закончились. Продолжите в Telegram - там ещё 3 бесплатно.',busy:'Доктор сейчас очень занят. Попробуйте позже или воспользуйтесь ботом в Telegram.',
+    ru:{limit:'Сегодняшние 3 бесплатные проверки закончились. Продолжите в Telegram - там первая проверка бесплатно.',busy:'Доктор сейчас очень занят. Попробуйте позже или воспользуйтесь ботом в Telegram.',
         not_an_image:'Похоже, это не фото. Выберите картинку JPG или PNG.',too_large:'Фото слишком большое. Выберите поменьше.',
         error:'В этот раз доктор не смог ответить. Попробуйте ещё раз с более чётким фото листьев и стебля.',net:'Проблема со связью. Проверьте интернет и попробуйте снова.',
         left:function(n){return n>0?'Осталось бесплатных проверок сегодня: '+n:'Это была последняя бесплатная проверка на сегодня'}}
